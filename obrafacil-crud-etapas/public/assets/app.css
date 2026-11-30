@@ -1,0 +1,70 @@
+/* ObraFácil · ajustes sobre o Bootstrap 5.3 */
+:root {
+  --tinta: #1d2b33;
+  --cimento: #f1f3f2;
+  --azulejo: #17636e;
+  --azulejo-escuro: #114e57;
+  --borda: #d5dad8;
+
+  --bs-body-bg: var(--cimento);
+  --bs-body-color: var(--tinta);
+  --bs-link-color: var(--azulejo);
+  --bs-link-hover-color: var(--azulejo-escuro);
+  --bs-primary: var(--azulejo);
+  --bs-primary-rgb: 23, 99, 110;
+  --bs-border-radius: 0.375rem;
+}
+
+.btn-primary {
+  --bs-btn-bg: var(--azulejo);
+  --bs-btn-border-color: var(--azulejo);
+  --bs-btn-hover-bg: var(--azulejo-escuro);
+  --bs-btn-hover-border-color: var(--azulejo-escuro);
+  --bs-btn-active-bg: #0e434b;
+  --bs-btn-active-border-color: #0e434b;
+  --bs-btn-disabled-bg: var(--azulejo);
+  --bs-btn-disabled-border-color: var(--azulejo);
+}
+
+.barra {
+  background: var(--tinta);
+  color: #fff;
+}
+
+.marca {
+  color: #fff;
+  font-weight: 700;
+  font-size: 1.25rem;
+  letter-spacing: 0.01em;
+  text-decoration: none;
+}
+
+.marca:hover,
+.marca:focus-visible {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.barra-nota {
+  font-size: 0.875rem;
+  color: #c9d3d1;
+}
+
+.painel {
+  background: #fff;
+  border: 1px solid var(--borda);
+  border-radius: var(--bs-border-radius);
+}
+
+.coluna-andamento {
+  min-width: 11rem;
+}
+
+.progress {
+  height: 0.6rem;
+}
+
+/* A lista de obras usa .painel no container, então os itens não repetem a borda externa. */
+.list-group.painel .list-group-item {
+  border-color: var(--borda);
+}

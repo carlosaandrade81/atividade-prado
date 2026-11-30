@@ -1,0 +1,4 @@
+# Credenciais e logs nunca vão para o repositório
+config/config.php
+*.log
+.env
